@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560041948724",
+    "project_id": "fb-project-78e55",
+    "storage_bucket": "fb-project-78e55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560041948724:android:533dd5a4d432e649ac3c61",
+        "android_client_info": {
+          "package_name": "com.example.project_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMhTNE_SSXv6IB3O43j2x00WWxGHLuyB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
